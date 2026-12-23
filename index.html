@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>AI Video Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">✦</span> AI Video Studio</a>
+    <span class="status"><i></i> Free starter</span>
+  </header>
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">YOUR CREATIVE WORKSPACE</p>
+      <h1>Turn your ideas into <span>videos.</span></h1>
+      <p class="sub">Build scenes, add visuals and narration notes, preview your story, and export a video from your browser.</p>
+    </section>
+    <section class="workspace">
+      <aside class="panel scene-panel">
+        <div class="panel-head"><div><p class="eyebrow">TIMELINE</p><h2>Your scenes</h2></div><button id="addScene" class="primary small">＋ Add scene</button></div>
+        <div id="sceneList" class="scene-list"></div>
+        <p class="hint">Tip: add one scene for each shot in your story.</p>
+      </aside>
+      <section class="panel editor-panel">
+        <div class="panel-head"><div><p class="eyebrow">SCENE EDITOR</p><h2 id="sceneHeading">Scene 1</h2></div><button id="removeScene" class="quiet">Remove scene</button></div>
+        <label>Scene title<input id="sceneTitle" placeholder="A new beginning"></label>
+        <label>On-screen text<textarea id="sceneText" rows="3" placeholder="Text viewers will see..."></textarea></label>
+        <label>Narration notes<textarea id="sceneVoice" rows="3" placeholder="What should the narrator say?"></textarea></label>
+        <label class="upload">Scene image<input id="sceneImage" type="file" accept="image/*"><span id="imageName">Choose an image from your device</span></label>
+        <div class="editor-actions"><button id="previewBtn" class="secondary">Preview video</button><button id="exportBtn" class="primary">Export WebM</button></div>
+        <p id="message" class="hint" aria-live="polite">Your project stays in this browser tab. Save your images separately.</p>
+      </section>
+      <section class="panel preview-panel">
+        <div class="panel-head"><div><p class="eyebrow">LIVE PREVIEW</p><h2>Video canvas</h2></div><span class="format">16:9</span></div>
+        <div class="canvas-wrap"><canvas id="preview" width="1280" height="720"></canvas></div>
+        <div class="preview-foot"><span id="previewCount">Scene 1 of 1</span><span>1280 × 720</span></div>
+      </section>
+    </section>
+    <footer>AI Video Studio · Early development · Free-first tools</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
